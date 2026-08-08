@@ -1,0 +1,48 @@
+import { SpecialOffer } from '../types';
+
+export const offersData: SpecialOffer[] = [
+  {
+    id: 'deal-1',
+    title: 'Family Feast Combo',
+    badge: 'SAVE 25%',
+    description: 'The ultimate family hunger buster deal packed with burgers, fries, and drinks!',
+    items: ['2 Crispy Zinger Burgers', '2 Classic Chicken Burgers', '2 Large Masala Fries', '1.5 Litre Cold Drink'],
+    originalPrice: 2100,
+    discountedPrice: 1590,
+    image: 'https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&q=80&w=800',
+    popular: true,
+  },
+  {
+    id: 'deal-2',
+    title: 'Couple Delight Deal',
+    badge: 'BESTSELLER',
+    description: 'Perfect meal for two! Enjoy juicy burgers with crispy loaded fries and cold drinks.',
+    items: ['2 Spicy Zinger Burgers', '1 Cheese Loaded Fries', '2 Chilled Drinks (500ml)'],
+    originalPrice: 1550,
+    discountedPrice: 1190,
+    image: 'https://images.unsplash.com/photo-1594212699903-ec8a3eca50f6?auto=format&fit=crop&q=80&w=800',
+    popular: true,
+  },
+  {
+    id: 'deal-3',
+    title: 'Mega Pizza Combo',
+    badge: 'HOT DEAL',
+    description: 'Cheesy party pizza deal with stuffed crust and fresh cold beverage.',
+    items: ['1 Large Special Pizza (13 inch)', '6 Pcs Hot Wings', '1.5 Litre Cold Drink'],
+    originalPrice: 1950,
+    discountedPrice: 1490,
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=800',
+    popular: false,
+  },
+  {
+    id: 'deal-4',
+    title: 'Student Budget Saver',
+    badge: 'SUPER SAVER',
+    description: 'Quick & filling pocket-friendly meal deal designed especially for students.',
+    items: ['1 Zinger Burger OR Chicken Wrap', '1 Regular Fries', '1 Cold Drink (345ml)'],
+    originalPrice: 750,
+    discountedPrice: 550,
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=800',
+    popular: false,
+  },
+];
